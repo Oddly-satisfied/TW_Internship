@@ -1,2 +1,10 @@
-# TW_Internship
-Welcome to TW_Internship, your gateway to projects in NLP, AI, and data analysis. Dive into Autocorrect, Resume Parser, and AI Chatbot to see my expertise in action. Connect with me for more!
+# TW Internship Projects
+
+This repository contains the projects completed during my **Topper World Internship**:
+
+1. **Autocorrect System**  
+2. **Resume Parser**
+
+### About
+- These are simple, beginner-friendly projects.  
+- The complete code for each project is provided in this repository.  
